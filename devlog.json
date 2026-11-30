@@ -1,12 +1,24 @@
 {
   "version": 1,
-  "updated": "2026-11-16",
+  "updated": "2026-11-30",
   "entries": [
     {
-      "date": "2026-11-16",
+      "date": "2026-11-30",
+      "category": "Coming Soon",
+      "title": "December update listed on Google Play",
+      "body": "The December update is now listed on Google Play as upcoming content. Its release is anticipated for December."
+    },
+    {
+      "date": "2026-11-25",
       "category": "In Development",
-      "title": "More ways to play Galaxiga Retro",
-      "body": "We're improving Daily Operations, formation movement and power-up visibility. New features are being tested before wider release."
+      "title": "December update: new boss encounters and difficulty modes",
+      "body": "We're developing new boss animations and sprites, easy, moderate and hard modes, new boss mechanics and shooting patterns, tandem bosses, and mini-bosses. The update is planned for December."
+    },
+    {
+      "date": "2026-11-21",
+      "category": "In Development",
+      "title": "Version 3.1.2: Boss and combat updates",
+      "body": "We're reworking boss spritework, improving and balancing boss encounters, and creating new bullet sprites."
     }
   ]
 }

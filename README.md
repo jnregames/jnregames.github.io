@@ -17,6 +17,16 @@ Run `python3 -m http.server 8765` from this directory, then open http://localhos
 
 No Node build, subscriptions, tracking scripts, account system, social SDK, external font provider, or custom domain is required. Root HTML is served directly by GitHub Pages; the Spanish version is at `/es/`.
 
+## Developer notes feeds
+
+The developer notes are available as static JSON in three languages:
+
+- English: `/devlog.json` (https://jnregames.github.io/devlog.json)
+- Spanish: `/es/devlog.json` (https://jnregames.github.io/es/devlog.json)
+- French: `/fr/devlog.json` (https://jnregames.github.io/fr/devlog.json)
+
+Choose the URL for the language you need; each feed has the same `version`, `updated`, and `entries` structure. When adding or changing a note, update all three files together, preserving the same entry order and dates and translating `category`, `title`, and `body`. Keep only the three most recent notes in each feed, removing the oldest when adding a new one. Set `updated` to the same date in each file. Run `python3 tools/validate_site.py` to check that the feeds remain aligned. These feeds are independent of the English and Spanish website pages.
+
 ## Preserved resources
 
 `app-ads.txt` is unchanged. Footer privacy links keep the existing working public URL `https://jnregames.github.io/game/privacy-policy.txt`; that path is outside this checkout and must remain available. Support email matches the public Google Play listing. No privacy text was rewritten.

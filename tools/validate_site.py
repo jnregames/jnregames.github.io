@@ -49,4 +49,15 @@ if config['status'] == 'coming_soon':
         text = path.read_text()
         assert ('PRÓXIMAMENTE' if pages[path].lang == 'es' else 'COMING SOON') in text
         assert 'AVAILABLE NOW' not in text and 'YA DISPONIBLE' not in text
-print(f'PASS: {len(pages)} pages; routes/anchors/assets, metadata/canonicals, language, H1, release status and official Google Play targets')
+feeds = [json.loads((ROOT / path).read_text(encoding='utf-8')) for path in
+         ('devlog.json', 'es/devlog.json', 'fr/devlog.json')]
+reference = feeds[0]
+for feed in feeds:
+    assert set(feed) == {'version', 'updated', 'entries'}
+    assert feed['version'] == reference['version'] and feed['updated'] == reference['updated']
+    assert len(feed['entries']) <= 3 and len(feed['entries']) == len(reference['entries'])
+    for entry, original in zip(feed['entries'], reference['entries']):
+        assert set(entry) == {'date', 'category', 'title', 'body'}
+        assert entry['date'] == original['date']
+        assert all(isinstance(entry[key], str) and entry[key].strip() for key in entry)
+print(f'PASS: {len(pages)} pages and {len(feeds)} aligned developer notes feeds')

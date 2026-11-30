@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "entries": [
+    {
+      "date": "2026-11-30",
+      "category": "À venir",
+      "title": "La mise à jour de décembre est annoncée sur Google Play",
+      "body": "La mise à jour de décembre figure désormais sur Google Play parmi les contenus à venir. Sa sortie est prévue en décembre."
+    },
+    {
+      "date": "2026-11-25",
+      "category": "En développement",
+      "title": "Mise à jour de décembre : nouveaux boss et modes de difficulté",
+      "body": "Nous développons de nouvelles animations et de nouveaux sprites pour les boss, des modes facile, modéré et difficile, de nouvelles mécaniques et de nouveaux schémas de tir, des boss en tandem et des mini-boss. La mise à jour est prévue pour décembre."
+    },
+    {
+      "date": "2026-11-21",
+      "category": "En développement",
+      "title": "Version 3.1.2 : améliorations des boss et des combats",
+      "body": "Nous retravaillons les sprites des boss, améliorons et équilibrons leurs affrontements, et créons de nouveaux sprites pour les projectiles."
+    }
+  ]
+}

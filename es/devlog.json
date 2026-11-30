@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "entries": [
+    {
+      "date": "2026-11-30",
+      "category": "Próximamente",
+      "title": "La actualización de diciembre ya aparece en Google Play",
+      "body": "La actualización de diciembre ya aparece en Google Play como contenido próximo. Su lanzamiento está previsto para diciembre."
+    },
+    {
+      "date": "2026-11-25",
+      "category": "En desarrollo",
+      "title": "Actualización de diciembre: nuevos jefes y modos de dificultad",
+      "body": "Estamos desarrollando nuevas animaciones y sprites para los jefes, modos de dificultad fácil, moderado y difícil, nuevas mecánicas y patrones de disparo, jefes en tándem y minijefes. La actualización está prevista para diciembre."
+    },
+    {
+      "date": "2026-11-21",
+      "category": "En desarrollo",
+      "title": "Versión 3.1.2: mejoras en los jefes y el combate",
+      "body": "Estamos renovando los sprites de los jefes, mejorando y equilibrando sus enfrentamientos y creando nuevos sprites para los proyectiles."
+    }
+  ]
+}
