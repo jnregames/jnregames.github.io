@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "entries": [
+    {
+      "date": "2026-12-01",
+      "category": "En développement",
+      "title": "Sur quoi nous travaillons pour décembre",
+      "body": "Nous travaillons sur davantage de boss et d’événements en jeu, ainsi que sur des corrections et de nouvelles fonctionnalités pour décembre."
+    },
     {
       "date": "2026-11-30",
       "category": "Disponible dès maintenant",
-      "title": "La mise à jour de décembre est disponible sur Google Play",
-      "body": "Le contenu le plus récent de Galaxiga Retro est disponible dès maintenant sur Google Play. Jouez à la mise à jour de décembre dès aujourd’hui !"
+      "title": "La version 3.1.2 est disponible sur Google Play",
+      "body": "La version 3.1.2 de Galaxiga Retro est disponible dès maintenant sur Google Play."
     },
     {
       "date": "2026-11-25",
       "category": "En développement",
       "title": "Mise à jour de décembre : nouveaux boss et modes de difficulté",
       "body": "Nous développons de nouvelles animations et de nouveaux sprites pour les boss, des modes facile, modéré et difficile, de nouvelles mécaniques et de nouveaux schémas de tir, des boss en tandem et des mini-boss. La mise à jour est prévue pour décembre."
-    },
-    {
-      "date": "2026-11-21",
-      "category": "En développement",
-      "title": "Version 3.1.2 : améliorations des boss et des combats",
-      "body": "Nous retravaillons les sprites des boss, améliorons et équilibrons leurs affrontements, et créons de nouveaux sprites pour les projectiles."
     }
   ]
 }
