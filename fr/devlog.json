@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updated": "2026-12-09",
+  "entries": [
+    {
+      "date": "2026-12-09",
+      "category": "Bientôt disponible",
+      "title": "Galaxiga 3.1.3 : mise à jour de janvier",
+      "body": "Bientôt disponible : une correction de la continuité du score, des menus plus clairs, des traductions améliorées, des améliorations de vaisseau plus faciles à comprendre, des combats plus difficiles et un gameplay plus fluide."
+    },
+    {
+      "date": "2026-12-01",
+      "category": "En développement",
+      "title": "Sur quoi nous travaillons pour janvier",
+      "body": "Nous travaillons sur davantage de boss et d’événements en jeu, ainsi que sur des corrections et de nouvelles fonctionnalités pour janvier."
+    },
+    {
+      "date": "2026-11-30",
+      "category": "Disponible dès maintenant",
+      "title": "La version 3.1.2 est disponible sur Google Play",
+      "body": "La version 3.1.2 de Galaxiga Retro est disponible dès maintenant sur Google Play."
+    }
+  ]
+}
