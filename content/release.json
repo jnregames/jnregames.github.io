@@ -3,16 +3,34 @@
   "status": "in_development",
   "features": [
     {
-      "en": ["Rift ships", "Earn Nullwing and Cinder by clearing their respective rifts three times each."],
-      "es": ["Naves de las grietas", "Consigue Nullwing y Cinder al completar tres veces la grieta de cada nave."]
+      "en": [
+        "Realm Rifts",
+        "Fight through the waves in each rift to uncover its rewards."
+      ],
+      "es": [
+        "Grietas de los reinos",
+        "Supera las oleadas de cada grieta para descubrir sus recompensas."
+      ]
     },
     {
-      "en": ["Vanguard evolves", "Watch Vanguard change shape as its reactor reaches levels 5, 10, 15 and 20."],
-      "es": ["Vanguard evoluciona", "Vanguard cambia de forma cuando su reactor alcanza los niveles 5, 10, 15 y 20."]
+      "en": [
+        "Vanguard evolves",
+        "Watch Vanguard change shape as its reactor reaches levels 5, 10, 15 and 20."
+      ],
+      "es": [
+        "Vanguard evoluciona",
+        "Vanguard cambia de forma cuando su reactor alcanza los niveles 5, 10, 15 y 20."
+      ]
     },
     {
-      "en": ["A steadier difficulty curve", "From Sector 9 onward, new limits control how many enemies can dive at once and how many shots can fill the screen."],
-      "es": ["Dificultad progresiva", "A partir del sector 9, hay límites para los ataques en picado simultáneos y los disparos enemigos en pantalla."]
+      "en": [
+        "A steadier difficulty curve",
+        "From Sector 9 onward, new limits control how many enemies can dive at once and how many shots can fill the screen."
+      ],
+      "es": [
+        "Dificultad progresiva",
+        "A partir del sector 9, hay límites para los ataques en picado simultáneos y los disparos enemigos en pantalla."
+      ]
     }
   ]
 }

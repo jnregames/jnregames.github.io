@@ -4,7 +4,7 @@ document.querySelectorAll('[data-youtube]').forEach(preview => {
     event.preventDefault();
     const player = document.createElement('iframe');
     player.src = `https://www.youtube-nocookie.com/embed/${preview.dataset.youtube}`;
-    player.title = 'Galaxiga Retro — Boss Rematches, Lasers & Mining';
+    player.title = preview.getAttribute('aria-label');
     player.allow = 'encrypted-media; picture-in-picture; fullscreen';
     player.allowFullscreen = true;
     player.referrerPolicy = 'strict-origin-when-cross-origin';

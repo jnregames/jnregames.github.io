@@ -52,7 +52,11 @@ assert config['status'] == 'in_development'
 for path in (ROOT/'index.html', ROOT/'es/index.html'):
     page = pages[path]
     assert 'roster' in page.ids and config['version'] in path.read_text()
-    assert len({link for link in page.links if link.startswith('/assets/roster/')}) == 42
+    public_art = {link for link in page.links if link.startswith('/assets/roster/')}
+    assert len(public_art) == 34
+    assert public_art == {'/' + str(f.relative_to(ROOT)) for f in (ROOT/'assets/roster').glob('*.webp')}
+    assert len({link for link in page.links if link.startswith('/assets/arcade-')}) == 3
+    assert 'data-youtube="eZL8MwIR_dI"' in path.read_text()
     assert '3.1.0' not in path.read_text()
 feeds = [json.loads((ROOT / path).read_text(encoding='utf-8')) for path in
          ('devlog.json', 'es/devlog.json', 'fr/devlog.json')]

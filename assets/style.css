@@ -30,7 +30,7 @@
 .fleet input:focus-visible+label {outline:3px solid orange;outline-offset:3px}
 .fleet input:checked+label {background:var(--mint);color:var(--bg)}
 .fleet ul {display:none;list-style:none;padding:0;margin:16px 0 0;width:100%;gap:12px;grid-template-columns:repeat(3,1fr)}
-#prestige:checked~.prestige,#campaign:checked~.campaign,#ships:checked~.ships,#fighters:checked~.fighters {display:grid}
+#campaign:checked~.campaign,#ships:checked~.ships,#fighters:checked~.fighters {display:grid}
 .fleet .ships,.fleet .fighters {grid-template-columns:repeat(4,1fr)}
 .fleet li {text-align:center;padding:7% 5% 5%;font-weight:650;background:radial-gradient(ellipse at 50% 30%,#1a3351,#0a1726);border:1px solid var(--line);border-radius:14px}
 .fleet img {width:100%;height:clamp(90px,14vw,180px);margin:0 auto 15px}
@@ -42,3 +42,9 @@
   .fleet li {font-size:.82rem}
   .fleet img {margin-bottom:6px}
 }
+
+.mystery span {display:grid;place-items:center}
+.mystery span>* {grid-area:1/1}
+.mystery img {filter:brightness(0) drop-shadow(0 0 6px #76f7ce88)}
+.mystery span::after {content:"?";grid-area:1/1;z-index:1;font-size:2rem;color:var(--mint);margin-bottom:10px}
+.video-preview img {padding:4%;background:radial-gradient(ellipse,#372349,#061320)}
