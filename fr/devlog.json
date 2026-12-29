@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-29",
   "entries": [
+    {
+      "date": "2026-12-29",
+      "category": "En développement",
+      "title": "Ajustements de difficulté dans la prochaine mise à jour",
+      "body": "À partir du secteur 9, nous allons limiter le nombre de tirs ennemis à l’écran et le nombre d’ennemis qui peuvent attaquer en piqué en même temps. La limite de tirs augmentera à mesure que vous progresserez.\n\nNous ajustons aussi la difficulté d’Ember Rift et préparons Daily Strike, un défi chronométré avec un seul vaisseau et un seul cœur. Nous ajoutons des manches bonus thématiques avec un compteur de tirs réussis consécutifs et des médailles.\n\nPour suivre les actualités de Galaxiga, rejoignez-nous sur Instagram avec #galaxigaretro et abonnez-vous à notre chaîne YouTube @jnrgames7941."
+    },
+    {
+      "date": "2026-12-25",
+      "category": "En développement",
+      "title": "Le secteur 26 reste bloqué à la vague 5/5",
+      "body": "Nous prévoyons de corriger dans la prochaine mise à jour un problème qui empêche de progresser au-delà de la vague 5/5 du secteur 26. Nous travaillons aussi sur Realm Rifts et sur des changements aux missions quotidiennes.\n\nPour suivre les actualités de Galaxiga, rejoignez-nous sur Instagram avec #galaxigaretro et abonnez-vous à notre chaîne YouTube @jnrgames7941."
+    },
     {
       "date": "2026-12-19",
       "category": "Production",
       "title": "Galaxiga 3.2.0",
       "body": "La version 3.2.0, en cours d’examen sur Google Play, propose de nouvelles attaques de boss et davantage d’événements en jeu."
-    },
-    {
-      "date": "2026-11-30",
-      "category": "Disponible dès maintenant",
-      "title": "La version 3.1.2 est disponible sur Google Play",
-      "body": "La version 3.1.2 de Galaxiga Retro est disponible dès maintenant sur Google Play."
-    },
-    {
-      "date": "2026-11-25",
-      "category": "En développement",
-      "title": "Mise à jour de décembre : nouveaux boss et modes de difficulté",
-      "body": "Nous développons de nouvelles animations et de nouveaux sprites pour les boss, des modes facile, modéré et difficile, de nouvelles mécaniques et de nouveaux schémas de tir, des boss en tandem et des mini-boss. La mise à jour est prévue pour décembre."
     }
   ]
 }

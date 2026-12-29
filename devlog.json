@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-29",
   "entries": [
+    {
+      "date": "2026-12-29",
+      "category": "In Development",
+      "title": "Difficulty balancing in the next update",
+      "body": "Starting in Sector 9, we’re limiting how many enemy shots can be on screen and how many enemies can dive at once. The shot limit rises as you advance.\n\nWe’re also tuning Ember Rift difficulty and working on Daily Strike, a timed challenge with one ship and one heart. We’re adding themed bonus rounds with hit streaks and medals.\n\nFor more Galaxiga news, join us on Instagram at #galaxigaretro and subscribe to @jnrgames7941 on YouTube."
+    },
+    {
+      "date": "2026-12-25",
+      "category": "In Development",
+      "title": "Sector 26 gets stuck on wave 5/5",
+      "body": "The next update is planned to fix an issue that prevents players from progressing past wave 5/5 in Sector 26. We’re also working on Realm Rifts and changes to daily missions.\n\nFor more Galaxiga news, join us on Instagram at #galaxigaretro and subscribe to @jnrgames7941 on YouTube."
+    },
     {
       "date": "2026-12-19",
       "category": "Production",
       "title": "Galaxiga 3.2.0",
       "body": "Version 3.2.0 brings new boss attack patterns and more in-game events and is now under review on Google Play."
-    },
-    {
-      "date": "2026-11-30",
-      "category": "Available Now",
-      "title": "Version 3.1.2 is live on Google Play",
-      "body": "Galaxiga Retro version 3.1.2 is available now on Google Play."
-    },
-    {
-      "date": "2026-11-25",
-      "category": "In Development",
-      "title": "December update: new boss encounters and difficulty modes",
-      "body": "We're developing new boss animations and sprites, easy, moderate and hard modes, new boss mechanics and shooting patterns, tandem bosses, and mini-bosses. The update is planned for December."
     }
   ]
 }
