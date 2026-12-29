@@ -4,3 +4,41 @@
 /* Keep complete captures visible even when Unity capture viewports differ. */
 .home-gallery img{width:100%;aspect-ratio:9/16;object-fit:contain;background:#050a11}.home-gallery a{display:block}@media(max-width:640px){.home-gallery{grid-template-columns:1fr;gap:24px}.home-gallery figure{width:min(100%,360px);margin-inline:auto;padding:8px}.home-gallery figcaption{font-size:.9rem;padding:14px 8px}}
 .video-section{grid-template-columns:1fr 1.25fr;gap:50px}.video-container{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#02070c}.video-preview{display:flex;flex-direction:column;align-items:center;justify-content:center}.video-preview img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain}.video-play{display:block;width:100%;padding:18px;text-align:center;background:#122d3a;color:var(--mint);font-weight:750}.video-container iframe{display:block;width:100%;aspect-ratio:16/9;border:0}.video-container iframe:focus-visible{outline:3px solid #ffca76;outline-offset:-3px}@media(max-width:900px){.video-section{gap:30px;grid-template-columns:1fr 1fr}}@media(max-width:640px){.video-section{grid-template-columns:1fr;gap:24px}}
+
+/* Build 436 hangar and encounter */
+.encounter {
+  display:grid; justify-items:center; gap:18px; padding:6% 4% 5%;
+  background:radial-gradient(ellipse at 50% 23%,#753c843d,transparent 58%),
+    radial-gradient(#8dbffd80 1px,transparent 1.4px) 7px 5px/83px 97px,
+    radial-gradient(#c0e0ff55 1px,transparent 1.2px) 0 0/47px 59px,
+    linear-gradient(#10152e,#050b19 68%,#103446);
+  border:1px solid #335366; border-radius:22px; box-shadow:0 24px 70px #0005;
+}
+.encounter img,.fleet img {object-fit:contain}
+.encounter>img:first-child {width:64%;aspect-ratio:1.75;filter:drop-shadow(0 0 22px #ffa73140)}
+.encounter span {display:flex;justify-content:space-evenly;width:100%;margin-bottom:5%}
+.encounter span img {width:10%;aspect-ratio:1.25}
+.encounter span img:nth-child(even) {transform:translateY(35%)}
+.encounter>img:last-of-type {width:17%;aspect-ratio:1;filter:drop-shadow(0 6px 12px #61cfff88)}
+.encounter small {color:var(--mint);letter-spacing:.16em;font-size:.68rem}
+.encounter strong {margin-top:-14px}
+#roster {padding-top:30px}
+.fleet {display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.fleet input {position:absolute;opacity:0;width:1px;height:1px}
+.fleet label {cursor:pointer;padding:11px 18px;font-size:.9rem;font-weight:700;border-radius:24px;border:1px solid #355166;text-align:center}
+.fleet label:hover {border-color:var(--mint)}
+.fleet input:focus-visible+label {outline:3px solid orange;outline-offset:3px}
+.fleet input:checked+label {background:var(--mint);color:var(--bg)}
+.fleet ul {display:none;list-style:none;padding:0;margin:16px 0 0;width:100%;gap:12px;grid-template-columns:repeat(3,1fr)}
+#prestige:checked~.prestige,#campaign:checked~.campaign,#ships:checked~.ships,#fighters:checked~.fighters {display:grid}
+.fleet .ships,.fleet .fighters {grid-template-columns:repeat(4,1fr)}
+.fleet li {text-align:center;padding:7% 5% 5%;font-weight:650;background:radial-gradient(ellipse at 50% 30%,#1a3351,#0a1726);border:1px solid var(--line);border-radius:14px}
+.fleet img {width:100%;height:clamp(90px,14vw,180px);margin:0 auto 15px}
+.fleet .ships img {height:clamp(78px,11vw,130px)}
+.fleet .fighters img {height:70px;image-rendering:pixelated}
+@media(max-width:760px){
+  .fleet label {flex:1 0 45%;padding:11px 2px;font-size:.81rem}
+  .fleet ul,.fleet .ships,.fleet .fighters {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .fleet li {font-size:.82rem}
+  .fleet img {margin-bottom:6px}
+}

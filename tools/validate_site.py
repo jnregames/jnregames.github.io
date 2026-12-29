@@ -27,11 +27,16 @@ class Page(HTMLParser):
 
 pages = {p: Page(p) for p in ROOT.rglob('*.html') if '.git' not in p.parts}
 for path, page in pages.items():
-    assert page.h1 == 1 and page.lang in ('en', 'es'), path
-    assert all(page.meta.get(k) for k in ('description','viewport','og:title','og:description','og:image','og:url','twitter:card')), path
-    expected = 'https://jnregames.github.io/' + str(path.relative_to(ROOT).parent).replace('.', '').strip('/')
-    expected = expected.rstrip('/') + '/'
-    assert page.canonical == expected == page.meta['og:url'], (path, expected)
+    if path.parent.name == '3-1-0':
+        home = '/es/' if page.lang == 'es' else '/'
+        assert page.canonical == 'https://jnregames.github.io' + home
+        assert f'content="0;url={home}#game"' in path.read_text()
+    else:
+        assert page.h1 == 1 and page.lang in ('en', 'es'), path
+        assert all(page.meta.get(k) for k in ('description','viewport','og:title','og:description','og:image','og:url','twitter:card')), path
+        expected = 'https://jnregames.github.io/' + str(path.relative_to(ROOT).parent).replace('.', '').strip('/')
+        expected = expected.rstrip('/') + '/'
+        assert page.canonical == expected == page.meta['og:url'], (path, expected)
     for link in page.links:
         u = urlsplit(link)
         if u.netloc == 'play.google.com':
@@ -43,12 +48,12 @@ for path, page in pages.items():
         assert target.exists(), (path, link)
         if u.fragment and target in pages: assert u.fragment in pages[target].ids, (path, link)
 config = json.loads((ROOT/'content/release.json').read_text())
-assert config['status'] in ('coming_soon', 'available_now')
-if config['status'] == 'coming_soon':
-    for path in pages:
-        text = path.read_text()
-        assert ('PRÓXIMAMENTE' if pages[path].lang == 'es' else 'COMING SOON') in text
-        assert 'AVAILABLE NOW' not in text and 'YA DISPONIBLE' not in text
+assert config['status'] == 'in_development'
+for path in (ROOT/'index.html', ROOT/'es/index.html'):
+    page = pages[path]
+    assert 'roster' in page.ids and config['version'] in path.read_text()
+    assert len({link for link in page.links if link.startswith('/assets/roster/')}) == 42
+    assert '3.1.0' not in path.read_text()
 feeds = [json.loads((ROOT / path).read_text(encoding='utf-8')) for path in
          ('devlog.json', 'es/devlog.json', 'fr/devlog.json')]
 reference = feeds[0]
@@ -56,6 +61,8 @@ for feed in feeds:
     assert set(feed) == {'version', 'updated', 'entries'}
     assert feed['version'] == reference['version'] and feed['updated'] == reference['updated']
     assert len(feed['entries']) <= 3 and len(feed['entries']) == len(reference['entries'])
+    invitation = feed['entries'][0]['body'].splitlines()[-1]
+    assert '#galaxigaretro' in invitation and '@jnrgames7941' in invitation, 'Keep the social invitation on the newest note'
     for entry, original in zip(feed['entries'], reference['entries']):
         assert set(entry) == {'date', 'category', 'title', 'body'}
         assert entry['date'] == original['date']
